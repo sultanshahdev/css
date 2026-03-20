@@ -1,0 +1,86 @@
+/*
+makes all elemets of html to
+the bordex-box layout which is
+ much more convinient and accounts
+for (border-size + padding size + content-box)
+ size as the size of whole element
+html
+*/
+{
+    box-sizing: border-box;
+}
+
+
+*, *:before, *:after
+{
+    box-sizing 
+}
+
+/*
+removing default margins
+from all elements
+*/
+*:not (dialog)
+{
+    margin:0;
+}
+
+/*
+flexible size to all elements
+*/
+@media (prefers-reduced-motion: no-preference)
+{
+    html
+    {
+	interpolate-size: allow-keywords;
+    }
+}
+
+/*
+suitable line height for paragraph
+note this messes up the spacing between headings
+*/
+body
+{
+    line-height:1.5;
+}
+
+/*
+improved text rendering
+for a good macOS experiencse
+*/
+body
+{
+    -webkit-font-smoothing: antialiased;
+}
+
+/* improved media defaults */
+img,picture,video,canvas,svg
+{
+    display:block;
+    max-width:100%;
+}
+
+/* font inherit */
+input,button,textarea,select
+{
+    font:inherit;
+}
+
+/*  avoiding text-overflows */
+p,h1,h2,h3,h4,h5,h6
+{
+    overflow-wrap: break-word:
+}
+/* making text ends good */
+p
+{
+    text-wrap:pretty;
+}
+#root, __next
+{
+    isolation: isolate;
+}
+
+
+
